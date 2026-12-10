@@ -41,8 +41,8 @@
     <text x="400" y="258" font-size="16" font-weight="700" fill="#79c0ff">Repos</text><text x="530" y="258" font-size="16" fill="#e6edf3">39 public · 12 original · 27 forks</text>
     <text x="400" y="286" font-size="16" font-weight="700" fill="#79c0ff">Stars</text><text x="530" y="286" font-size="16" fill="#e6edf3">8 earned · 490 given</text>
     <text x="400" y="314" font-size="16" font-weight="700" fill="#79c0ff">Network</text><text x="530" y="314" font-size="16" fill="#e6edf3">3 followers · 0 following</text>
-    <text x="400" y="342" font-size="16" font-weight="700" fill="#79c0ff">Activity</text><text x="530" y="342" font-size="16" fill="#e6edf3">157 contributions in the last 12 months</text>
-    <text x="400" y="370" font-size="16" font-weight="700" fill="#79c0ff">Collab</text><text x="530" y="370" font-size="16" fill="#e6edf3">0 pull requests · 29 issues</text>
+    <text x="400" y="342" font-size="16" font-weight="700" fill="#79c0ff">Activity</text><text x="530" y="342" font-size="16" fill="#e6edf3">159 contributions in the last 12 months</text>
+    <text x="400" y="370" font-size="16" font-weight="700" fill="#79c0ff">Collab</text><text x="530" y="370" font-size="16" fill="#e6edf3">29 issues</text>
     <text x="400" y="398" font-size="16" font-weight="700" fill="#79c0ff">Focus</text><text x="530" y="398" font-size="16" fill="#e6edf3">Testing · AI Agents · Android · Dev Tools</text>
     <text x="400" y="430" font-size="16" font-weight="700" fill="#79c0ff">Langs</text>
     <clipPath id="bar"><rect x="530" y="421" width="610" height="10" rx="5"/></clipPath>
