@@ -51,12 +51,12 @@ describe("Ethan77-d", () => {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,python,go,js,ts,vue,react,nodejs,mysql,redis&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cgo%2Cjs%2Cts%2Cvue%2Creact%2Cnodejs%2Cmysql%2Credis&theme=dark" />
     <img src="https://skillicons.dev/icons?i=java,spring,python,go,js,ts,vue,react,nodejs,mysql,redis&theme=light" alt="Languages & frameworks" />
   </picture>
   <br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,selenium,postman,docker,linux,nginx,cloudflare,git,idea,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio%2Cselenium%2Cpostman%2Cdocker%2Clinux%2Cnginx%2Ccloudflare%2Cgit%2Cidea%2Cvscode&theme=dark" />
     <img src="https://skillicons.dev/icons?i=androidstudio,selenium,postman,docker,linux,nginx,cloudflare,git,idea,vscode&theme=light" alt="Testing & tooling" />
   </picture>
 </p>
