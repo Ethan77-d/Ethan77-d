@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-label="Ethan77-d GitHub stats">
+  <defs><clipPath id="win"><rect x="8" y="8" width="1184" height="474" rx="14"/></clipPath></defs>
+  <style>
+    text { font-family: ui-monospace, "JetBrains Mono", "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", monospace; }
+    .fade { animation: fadeUp .6s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .motion { display: none; } }
+  </style>
+  <rect x="8" y="8" width="1184" height="474" rx="14" fill="#0d1117"/>
+  <g clip-path="url(#win)">
+    <rect x="8" y="8" width="1184" height="44" fill="#161b22"/>
+    <line x1="8" y1="52" x2="1192" y2="52" stroke="#30363d"/>
+  </g>
+  <circle cx="34.5" cy="30" r="6.5" fill="#ff5f57"/><circle cx="56.5" cy="30" r="6.5" fill="#febc2e"/><circle cx="78.5" cy="30" r="6.5" fill="#28c840"/>
+  <text x="600" y="34.5" text-anchor="middle" font-size="13" fill="#6e7681">ethan77-d@github: ~ — neofetch</text>
+  <text x="1170" y="34.5" text-anchor="end" font-size="12" fill="#6e7681">updated 2026-12-10</text>
+  <text x="56" y="100" font-size="17" fill="#3fb950">➜</text><text x="80.65" y="100" font-size="17" fill="#79c0ff">~</text><text x="104" y="100" font-size="17" fill="#e6edf3">neofetch</text>
+
+  <g class="fade" style="animation-delay:.15s">
+    <text x="64" y="160" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#8b949e">       _______</text>
+    <text x="64" y="183" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#8b949e">      |_______|</text>
+    <text x="64" y="206" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#8b949e">       |     |</text>
+    <text x="64" y="229" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#8b949e">       |     |</text>
+    <text x="64" y="252" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#8b949e">      /       \ </text>
+    <text x="64" y="275" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#8b949e">     /         \ </text>
+    <text x="64" y="298" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#7ee787">    / ~~~~~~~~~ \ </text>
+    <text x="64" y="321" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#3fb950">   /  o   .   o  \ </text>
+    <text x="64" y="344" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#79c0ff">  /  .  o   .  .  \ </text>
+    <text x="64" y="367" font-size="17" font-weight="700" xml:space="preserve" style="white-space:pre" fill="#58a6ff">  \_______________/</text>
+    <rect x="64" y="402" width="30" height="18" fill="#ff7b72"/><rect x="94" y="402" width="30" height="18" fill="#ffa657"/><rect x="124" y="402" width="30" height="18" fill="#e3b341"/><rect x="154" y="402" width="30" height="18" fill="#3fb950"/><rect x="184" y="402" width="30" height="18" fill="#79c0ff"/><rect x="214" y="402" width="30" height="18" fill="#58a6ff"/><rect x="244" y="402" width="30" height="18" fill="#d2a8ff"/><rect x="274" y="402" width="30" height="18" fill="#8b949e"/>
+  </g>
+
+  <g class="fade" style="animation-delay:.3s">
+    <text x="400" y="148" font-size="18" font-weight="700"><tspan fill="#3fb950">ethan77-d</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#79c0ff">github</tspan></text>
+    <text x="400" y="172" font-size="16" fill="#6e7681">----------------</text>
+    <text x="400" y="202" font-size="16" font-weight="700" fill="#79c0ff">Role</text><text x="530" y="202" font-size="16" fill="#e6edf3">Test Development Engineer · 测试开发</text>
+    <text x="400" y="230" font-size="16" font-weight="700" fill="#79c0ff">Uptime</text><text x="530" y="230" font-size="16" fill="#e6edf3">6 years, 3 months · since Sep 2020</text>
+    <text x="400" y="258" font-size="16" font-weight="700" fill="#79c0ff">Repos</text><text x="530" y="258" font-size="16" fill="#e6edf3">38 public · 11 original · 27 forks</text>
+    <text x="400" y="286" font-size="16" font-weight="700" fill="#79c0ff">Stars</text><text x="530" y="286" font-size="16" fill="#e6edf3">8 earned · 490 given</text>
+    <text x="400" y="314" font-size="16" font-weight="700" fill="#79c0ff">Network</text><text x="530" y="314" font-size="16" fill="#e6edf3">3 followers · 0 following</text>
+    <text x="400" y="342" font-size="16" font-weight="700" fill="#79c0ff">Activity</text><text x="530" y="342" font-size="16" fill="#e6edf3">156 contributions in the last 12 months</text>
+    <text x="400" y="370" font-size="16" font-weight="700" fill="#79c0ff">Collab</text><text x="530" y="370" font-size="16" fill="#e6edf3">34 pull requests · 29 issues</text>
+    <text x="400" y="398" font-size="16" font-weight="700" fill="#79c0ff">Focus</text><text x="530" y="398" font-size="16" fill="#e6edf3">Testing · AI Agents · Android · Dev Tools</text>
+    <text x="400" y="430" font-size="16" font-weight="700" fill="#79c0ff">Langs</text>
+    <clipPath id="bar"><rect x="530" y="421" width="610" height="10" rx="5"/></clipPath>
+    <rect x="530" y="421" width="610" height="10" rx="5" fill="#21262d"/>
+    <g clip-path="url(#bar)"><rect x="530.0" y="421" width="245.9" height="10" fill="#f1e05a"/><rect x="777.9" y="421" width="204.2" height="10" fill="#b07219"/><rect x="984.1" y="421" width="95.3" height="10" fill="#663399"/><rect x="1081.4" y="421" width="49.0" height="10" fill="#e34c26"/><rect x="1132.5" y="421" width="7.5" height="10" fill="#3572A5"/></g>
+    <circle cx="535" cy="451.5" r="5" fill="#f1e05a"/><text x="545" y="456" font-size="14" fill="#e6edf3">JavaScript <tspan fill="#6e7681">40.6%</tspan></text>
+    <circle cx="701.4" cy="451.5" r="5" fill="#b07219"/><text x="711.4" y="456" font-size="14" fill="#e6edf3">Java <tspan fill="#6e7681">33.8%</tspan></text>
+    <circle cx="817.4" cy="451.5" r="5" fill="#663399"/><text x="827.4" y="456" font-size="14" fill="#e6edf3">CSS <tspan fill="#6e7681">16.0%</tspan></text>
+    <circle cx="925" cy="451.5" r="5" fill="#e34c26"/><text x="935" y="456" font-size="14" fill="#e6edf3">HTML <tspan fill="#6e7681">8.4%</tspan></text>
+    <circle cx="1032.6" cy="451.5" r="5" fill="#3572A5"/><text x="1042.6" y="456" font-size="14" fill="#e6edf3">Python <tspan fill="#6e7681">1.2%</tspan></text>
+  </g>
+  <rect x="8.5" y="8.5" width="1183" height="473" rx="14" fill="none" stroke="#30363d"/>
+</svg>

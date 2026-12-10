@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="452" viewBox="0 0 1200 452" role="img" aria-label="Ethan77-d — Test Development Engineer">
+  <defs>
+    <clipPath id="win"><rect x="8" y="8" width="1184" height="436" rx="14"/></clipPath>
+    <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="444.40000000000003" y2="0">
+      <stop offset="0" stop-color="#1f2328"/><stop offset=".5" stop-color="#1f2328"/>
+      <stop offset=".68" stop-color="#2da44e"/><stop offset="1" stop-color="#0969da"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ac26b"/><stop offset="1" stop-color="#218bff"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#2da44e" stop-opacity=".22"/><stop offset="1" stop-color="#2da44e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="dotMask"><rect width="1200" height="452" fill="url(#fadeR)"/></mask>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#1f2328" fill-opacity="0.08"/></pattern>
+    <clipPath id="flask"><path d="M945,142 V222 L862,364 Q852,392 884,392 H1066 Q1098,392 1088,364 L1005,222 V142 Z"/></clipPath>
+    <clipPath id="typing"><rect x="100" y="80" height="32" width="1200"><animate attributeName="width" values="0;0;0;0;0;0;0;0;11.2;21.4;31.6;41.8;52.0;62.2;72.4;82.6;92.8;103.0;113.2;123.4;133.6;143.8;154.0;164.2;174.4;184.6;194.8;205.0;215.2;225.4;235.6;245.8;256.0;266.2;276.4;286.6;296.8;307.0;317.2;327.4;1200" calcMode="discrete" dur="1.44s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, "JetBrains Mono", "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", monospace; }
+    .fade { animation: fadeUp .6s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+    
+    .bubble { animation: rise 3s ease-in infinite both; }
+    @keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .85; } 80% { opacity: .6; } 100% { transform: translateY(-74px); opacity: 0; } }
+    .w1 { animation: w1 3.2s linear infinite; } @keyframes w1 { to { transform: translateX(-60px); } }
+    .w2 { animation: w2 5s linear infinite; } @keyframes w2 { to { transform: translateX(80px); } }
+    .glyph { animation: float 4.8s ease-out infinite both; }
+    @keyframes float { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: .95; } 100% { opacity: 0; transform: translateY(-54px); } }
+    .glow { animation: breathe 6s ease-in-out infinite; } @keyframes breathe { 50% { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .motion { display: none; } }
+  </style>
+  <rect x="8" y="8" width="1184" height="436" rx="14" fill="#ffffff"/>
+  <g clip-path="url(#win)"><rect x="8" y="52" width="1184" height="392" fill="url(#dots)" mask="url(#dotMask)"/>
+    <rect x="8" y="8" width="1184" height="44" fill="#f6f8fa"/>
+    <line x1="8" y1="52" x2="1192" y2="52" stroke="#d0d7de"/>
+  </g>
+  <circle cx="34.5" cy="30" r="6.5" fill="#ff5f57"/><circle cx="56.5" cy="30" r="6.5" fill="#febc2e"/><circle cx="78.5" cy="30" r="6.5" fill="#28c840"/>
+  <text x="600" y="34.5" text-anchor="middle" font-size="13" fill="#8c959f">ethan77-d@github: ~/profile — vitest</text>
+  
+
+  <!-- left: test run -->
+  <text x="56" y="104" font-size="17" fill="#1a7f37">➜</text><text x="80.65" y="104" font-size="17" fill="#0969da">~</text>
+  <text x="104" y="104" font-size="17" fill="#1f2328" clip-path="url(#typing)">npx vitest run ethan77-d.spec.ts</text>
+
+  <g class="fade" style="animation-delay:1.49s">
+    <rect x="56" y="118" width="46" height="21" rx="4" fill="#0969da" fill-opacity=".16"/>
+    <text x="79" y="133" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0969da">RUN</text>
+    <text x="114" y="133" font-size="14" fill="#8c959f">~/github/Ethan77-d</text>
+  </g>
+  <text class="fade" style="animation-delay:1.69s" x="52" y="212" font-size="76" font-weight="800" letter-spacing="-2" fill="url(#name)">Ethan77-d</text>
+  <text class="fade" style="animation-delay:1.89s" x="56" y="254" font-size="19" fill="#1f2328"><tspan fill="#1f2328" font-weight="700">Test Development Engineer</tspan><tspan fill="#8c959f"> / </tspan>测试开发<tspan fill="#8c959f"> · </tspan><tspan fill="#1a7f37">AI agent tinkerer</tspan></text>
+  <text class="fade" style="animation-delay:2.19s" x="56" y="298" font-size="16" fill="#1f2328"><tspan fill="#1a7f37">✓</tspan>  catches bugs before users do <tspan fill="#8c959f" font-size="14">2ms</tspan></text>
+  <text class="fade" style="animation-delay:2.44s" x="56" y="329" font-size="16" fill="#1f2328"><tspan fill="#1a7f37">✓</tspan>  tinkers with AI agents on Android &amp; the web <tspan fill="#8c959f" font-size="14">5ms</tspan></text>
+  <text class="fade" style="animation-delay:2.69s" x="56" y="360" font-size="16" fill="#1f2328"><tspan fill="#1a7f37">✓</tspan>  ships small tools that save real time <tspan fill="#8c959f" font-size="14">3ms</tspan></text>
+  <g class="fade" style="animation-delay:3.04s">
+    <rect x="56" y="388" width="54" height="22" rx="5" fill="#1a7f37"/>
+    <text x="83" y="404" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PASS</text>
+    <text x="124" y="404" font-size="15" fill="#59636e">Tests <tspan fill="#1a7f37" font-weight="700">3 passed</tspan> (3) <tspan fill="#8c959f">·</tspan> Duration 10ms <tspan class="cursor" fill="#0969da">█</tspan></text>
+  </g>
+
+  <!-- right: the flask -->
+  <g clip-path="url(#win)"><circle class="glow" cx="975" cy="318" r="200" fill="url(#glow)"/></g>
+  <path d="M945,142 V222 L862,364 Q852,392 884,392 H1066 Q1098,392 1088,364 L1005,222 V142 Z" fill="#1f2328" fill-opacity=".03"/>
+  <g clip-path="url(#flask)">
+    <path class="w2" d="M760,304 q20,-7 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 V400 H760 Z" fill="url(#liquid)" fill-opacity=".35"/>
+    <path class="w1" d="M840,300 q15,-6 30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 V400 H840 Z" fill="url(#liquid)" fill-opacity=".85"/>
+    <circle class="bubble" cx="905" cy="384" r="3.5" fill="#fff" style="animation-duration:3.4s;animation-delay:0s"/>
+    <circle class="bubble" cx="942" cy="380" r="2.5" fill="#fff" style="animation-duration:2.8s;animation-delay:1.1s"/>
+    <circle class="bubble" cx="980" cy="386" r="4.5" fill="#fff" style="animation-duration:3.8s;animation-delay:0.5s"/>
+    <circle class="bubble" cx="1018" cy="382" r="3" fill="#fff" style="animation-duration:3.1s;animation-delay:1.8s"/>
+    <circle class="bubble" cx="1050" cy="385" r="2.5" fill="#fff" style="animation-duration:2.6s;animation-delay:0.9s"/>
+    <circle class="bubble" cx="962" cy="375" r="2" fill="#fff" style="animation-duration:3s;animation-delay:2.3s"/>
+  </g>
+  <path d="M995,152 V220 L1068,344" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/>
+  <line x1="930.6" y1="262" x2="946.6" y2="262" stroke="#1f2328" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="908.4" y1="300" x2="924.4" y2="300" stroke="#1f2328" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="886.2" y1="338" x2="902.2" y2="338" stroke="#1f2328" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M945,142 V222 L862,364 Q852,392 884,392 H1066 Q1098,392 1088,364 L1005,222 V142" fill="none" stroke="#1f2328" stroke-opacity=".6" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="935" y="128" width="80" height="14" rx="6" fill="#ffffff" stroke="#1f2328" stroke-opacity=".6" stroke-width="2.5"/>
+  <text class="glyph motion" x="962" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#1a7f37" style="animation-delay:0s">✓</text>
+  <text class="glyph motion" x="990" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#0969da" style="animation-delay:0.8s">{ }</text>
+  <text class="glyph motion" x="972" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#8250df" style="animation-delay:1.6s">λ</text>
+  <text class="glyph motion" x="1000" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#9a6700" style="animation-delay:2.4s">&lt;/&gt;</text>
+  <text class="glyph motion" x="952" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#0969da" style="animation-delay:3.2s">01</text>
+  <text class="glyph motion" x="986" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#1a7f37" style="animation-delay:4s">✓</text>
+  <text x="975" y="422" text-anchor="middle" font-size="13" fill="#8c959f">// brewing ideas since 2020</text>
+  <rect x="8.5" y="8.5" width="1183" height="435" rx="14" fill="none" stroke="#d0d7de"/>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "username": "Ethan77-d",
+  "displayName": "Ethan77-d",
+  "timezone": "Asia/Shanghai",
+
+  "role": "Test Development Engineer",
+  "roleZh": "测试开发",
+  "headline": ["Test Development Engineer", "测试开发", "AI agent tinkerer"],
+
+  "specs": [
+    { "it": "catches bugs before users do", "ms": 2 },
+    { "it": "tinkers with AI agents on Android & the web", "ms": 5 },
+    { "it": "ships small tools that save real time", "ms": 3 }
+  ],
+
+  "focus": ["Testing", "AI Agents", "Android", "Dev Tools"],
+
+  "featured": [
+    {
+      "repo": "GPT-Images-gen",
+      "description": "前后端分离的 GPT-Image-2 生图工作台：文生图 / 图生图 / 任务轮询，对接中转站接口。"
+    },
+    {
+      "repo": "mailfree",
+      "description": "基于 Cloudflare Workers + D1 + R2 的开源临时邮箱服务，支持收发、转发与用户管理。"
+    },
+    {
+      "repo": "community",
+      "description": "论坛社区项目：Spring Boot + MyBatis + MySQL + Bootstrap，集成 GitHub OAuth 第三方登录。"
+    },
+    {
+      "repo": "CustomCamera",
+      "description": "基于 Camera2 API 的 Android 自定义相机：预览、拍照、录像、前后置切换与缩放。"
+    }
+  ],
+
+  "starred": { "count": 6 },
+  "excludeLanguages": [],
+
+  "footer": {
+    "message": "thanks for stopping by",
+    "note": ["made with", "coffee", "&", "test cases"]
+  }
+}
