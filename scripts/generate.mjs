@@ -384,7 +384,10 @@ function renderStats(t, d) {
     ['Stars', `${d.starsEarned} earned · ${compact(u.starredRepositories.totalCount)} given`],
     ['Network', `${plural(u.followers.totalCount, 'follower')} · ${u.following.totalCount} following`],
     ['Activity', `${d.total} contributions in the last 12 months`],
-    ['Collab', `${plural(u.pullRequests.totalCount, 'pull request')} · ${plural(u.issues.totalCount, 'issue')}`],
+    ['Collab', [
+      u.pullRequests.totalCount && plural(u.pullRequests.totalCount, 'pull request'),
+      u.issues.totalCount && plural(u.issues.totalCount, 'issue'),
+    ].filter(Boolean).join(' · ') || 'open to collaborate'],
     ['Focus', (config.focus || []).join(' · ')],
   ];
   const kx = 400, vx = 530, y0 = 148, step = 28;
