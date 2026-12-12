@@ -92,10 +92,10 @@ describe("Ethan77-d", () => {
 | Repository | Lang | Stars | About |
 | :-- | :-- | --: | :-- |
 | [antfu/antfu.me](https://github.com/antfu/antfu.me) | Markdown | ⭐ 1.1k | My personal website |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | Python | ⭐ 10.8k | 中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | Python | ⭐ 10.9k | 中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标… |
 | [bent2685/bent2685](https://github.com/bent2685/bent2685) | — | ⭐ 3 |  |
-| [aa1143/NamiGPT](https://github.com/aa1143/NamiGPT) | Python | ⭐ 375 | 零基础入门大模型（LLM）的基础教程：从零手写 GPT-2，一行行看懂大模型是怎么工作的 \| Build GPT-2 fr… |
-| [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | C++ | ⭐ 1.2k | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & co… |
+| [aa1143/NamiGPT](https://github.com/aa1143/NamiGPT) | Python | ⭐ 376 | 零基础入门大模型（LLM）的基础教程：从零手写 GPT-2，一行行看懂大模型是怎么工作的 \| Build GPT-2 fr… |
+| [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | C++ | ⭐ 1.3k | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & co… |
 | [jackwener/twitter-cli](https://github.com/jackwener/twitter-cli) | Python | ⭐ 3.1k | A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal |
 <!-- STARRED:END -->
 
