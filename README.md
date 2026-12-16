@@ -95,7 +95,7 @@ describe("Ethan77-d", () => {
 | [antfu/antfu.me](https://github.com/antfu/antfu.me) | Markdown | ⭐ 1.1k | My personal website |
 | [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | Python | ⭐ 11.1k | 中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标… |
 | [bent2685/bent2685](https://github.com/bent2685/bent2685) | — | ⭐ 3 |  |
-| [aa1143/NamiGPT](https://github.com/aa1143/NamiGPT) | Python | ⭐ 379 | 零基础入门大模型（LLM）的基础教程：从零手写 GPT-2，一行行看懂大模型是怎么工作的 \| Build GPT-2 fr… |
+| [aa1143/NamiGPT](https://github.com/aa1143/NamiGPT) | Python | ⭐ 380 | 零基础入门大模型（LLM）的基础教程：从零手写 GPT-2，一行行看懂大模型是怎么工作的 \| Build GPT-2 fr… |
 | [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | C++ | ⭐ 1.6k | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & co… |
 <!-- STARRED:END -->
 
