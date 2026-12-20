@@ -91,12 +91,12 @@ describe("Ethan77-d", () => {
 <!-- STARRED:START -->
 | Repository | Lang | Stars | About |
 | :-- | :-- | --: | :-- |
+| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 20 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
 | [kenn-io/roborev](https://github.com/kenn-io/roborev) | Go | ⭐ 1.9k | Continuous background code review database for agents, work faster and smarter with a… |
-| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Go | ⭐ 6.9k | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Cla… |
+| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Go | ⭐ 7k | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Cla… |
 | [antfu/antfu.me](https://github.com/antfu/antfu.me) | Markdown | ⭐ 1.1k | My personal website |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | Python | ⭐ 11.2k | 中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | Python | ⭐ 11.3k | 中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标… |
 | [bent2685/bent2685](https://github.com/bent2685/bent2685) | — | ⭐ 3 |  |
-| [aa1143/NamiGPT](https://github.com/aa1143/NamiGPT) | Python | ⭐ 384 | 零基础入门大模型（LLM）的基础教程：从零手写 GPT-2，一行行看懂大模型是怎么工作的 \| Build GPT-2 fr… |
 <!-- STARRED:END -->
 
 <p align="right"><sub>🤖 卡片与列表由 <a href="./.github/workflows/refresh.yml">GitHub Actions</a> 每日自动刷新 · 配置见 <a href="./profile.config.json"><code>profile.config.json</code></a></sub></p>
