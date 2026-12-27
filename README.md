@@ -91,11 +91,11 @@ describe("Ethan77-d", () => {
 <!-- STARRED:START -->
 | Repository | Lang | Stars | About |
 | :-- | :-- | --: | :-- |
-| [chenhg5/linker](https://github.com/chenhg5/linker) | Go | ⭐ 854 | An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app an… |
-| [parthh01/sphinx](https://github.com/parthh01/sphinx) | JavaScript | ⭐ 517 | You can outsource your thinking, but not your understanding. A hook for agent-assiste… |
-| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 33 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
+| [chenhg5/linker](https://github.com/chenhg5/linker) | Go | ⭐ 860 | An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app an… |
+| [parthh01/sphinx](https://github.com/parthh01/sphinx) | JavaScript | ⭐ 518 | You can outsource your thinking, but not your understanding. A hook for agent-assiste… |
+| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 35 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
 | [kenn-io/roborev](https://github.com/kenn-io/roborev) | Go | ⭐ 1.9k | Continuous background code review database for agents, work faster and smarter with a… |
-| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Go | ⭐ 7.1k | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Cla… |
+| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Go | ⭐ 7.2k | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Cla… |
 | [antfu/antfu.me](https://github.com/antfu/antfu.me) | Markdown | ⭐ 1.1k | My personal website |
 <!-- STARRED:END -->
 
