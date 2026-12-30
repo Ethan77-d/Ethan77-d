@@ -91,11 +91,11 @@ describe("Ethan77-d", () => {
 <!-- STARRED:START -->
 | Repository | Lang | Stars | About |
 | :-- | :-- | --: | :-- |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | ⭐ 84.6k | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droi… |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | ⭐ 84.7k | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droi… |
 | [woodti/whisk](https://github.com/woodti/whisk) | Swift | ⭐ 17 | 又小又快的 Mac 清理工具：安装包 3 MB，扫一遍不到 2 秒 |
-| [chenhg5/linker](https://github.com/chenhg5/linker) | Go | ⭐ 873 | An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app an… |
-| [parthh01/sphinx](https://github.com/parthh01/sphinx) | JavaScript | ⭐ 518 | You can outsource your thinking, but not your understanding. A hook for agent-assiste… |
-| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 46 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
+| [chenhg5/linker](https://github.com/chenhg5/linker) | Go | ⭐ 881 | An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app an… |
+| [parthh01/sphinx](https://github.com/parthh01/sphinx) | JavaScript | ⭐ 517 | You can outsource your thinking, but not your understanding. A hook for agent-assiste… |
+| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 47 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
 | [kenn-io/roborev](https://github.com/kenn-io/roborev) | Go | ⭐ 1.9k | Continuous background code review database for agents, work faster and smarter with a… |
 <!-- STARRED:END -->
 
