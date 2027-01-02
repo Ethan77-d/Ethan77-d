@@ -91,12 +91,12 @@ describe("Ethan77-d", () => {
 <!-- STARRED:START -->
 | Repository | Lang | Stars | About |
 | :-- | :-- | --: | :-- |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | ⭐ 91.6k | A coding-agent skill for multi-phase security audits with independently verified, mac… |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | ⭐ 85k | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droi… |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | ⭐ 91.7k | A coding-agent skill for multi-phase security audits with independently verified, mac… |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | ⭐ 85.1k | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droi… |
 | [woodti/whisk](https://github.com/woodti/whisk) | Swift | ⭐ 17 | 又小又快的 Mac 清理工具：安装包 3 MB，扫一遍不到 2 秒 |
-| [chenhg5/linker](https://github.com/chenhg5/linker) | Go | ⭐ 906 | An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app an… |
+| [chenhg5/linker](https://github.com/chenhg5/linker) | Go | ⭐ 910 | An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app an… |
 | [parthh01/sphinx](https://github.com/parthh01/sphinx) | JavaScript | ⭐ 519 | You can outsource your thinking, but not your understanding. A hook for agent-assiste… |
-| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 49 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
+| [Victor-Tau/cpr-jzjc](https://github.com/Victor-Tau/cpr-jzjc) | Rust | ⭐ 51 | 用于Codex Proxy RS平台的chatgpt降智自动检测插件 |
 <!-- STARRED:END -->
 
 <p align="right"><sub>🤖 卡片与列表由 <a href="./.github/workflows/refresh.yml">GitHub Actions</a> 每日自动刷新 · 配置见 <a href="./profile.config.json"><code>profile.config.json</code></a></sub></p>
